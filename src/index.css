@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Cormorant+Infant:ital,wght@0,300..700;1,300..700&family=Noto+Serif+KR:wght@300&display=swap');
+@import 'tailwindcss';
+
+/* GDC alias @font-face — Cormorant (normal) */
+@font-face {
+  font-family: 'Cormorant:Light';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq75u9.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Cormorant:Regular';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq75u9.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Cormorant:Medium';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq75u9.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Cormorant:SemiBold';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq75u9.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Cormorant:Bold';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq75u9.woff2) format('woff2');
+}
+
+/* GDC alias @font-face — Cormorant (italic) */
+@font-face {
+  font-family: 'Cormorant:Medium Italic';
+  font-style: italic;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorant/v24/H4cjBXOCl9bbnla_nHIq6qu_oqM.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Cormorant:SemiBold Italic';
+  font-style: italic;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorant/v24/H4cjBXOCl9bbnla_nHIq6qu_oqM.woff2) format('woff2');
+}
+
+/* GDC alias @font-face — Cormorant Infant (normal) */
+@font-face {
+  font-family: 'Cormorant Infant:Light';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantinfant/v22/HhyPU44g9vKiM1sORYSiWeAsLN997_cV2Q.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Cormorant Infant:SemiBold';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantinfant/v22/HhyPU44g9vKiM1sORYSiWeAsLN997_cV2Q.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Cormorant Infant:Bold';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantinfant/v22/HhyPU44g9vKiM1sORYSiWeAsLN997_cV2Q.woff2) format('woff2');
+}
+
+/* GDC alias @font-face — Cormorant Infant (italic) */
+@font-face {
+  font-family: 'Cormorant Infant:Medium Italic';
+  font-style: italic;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantinfant/v22/HhyJU44g9vKiM1sORYSiWeAsLN997_Il2xME.woff2) format('woff2');
+}
+
+/* GDC alias @font-face — Noto Serif KR */
+@font-face {
+  font-family: 'Noto Serif KR:Light';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/notoserifkr/v31/3JnoSDn90Gmq2mr3blnHaTZXbOtLJDvui3JOnci4eP5x65o.woff2) format('woff2');
+}
+
+/* Dream Avenue — not available via Google Fonts or file-scoped catalog; falls back to sans-serif */
+
+/* ── Intro video background ──────────────────────────────────────────────────
+   The Figma import sets a solid rgb(4,4,4) inline background-image on the intro
+   section. !important is required to override inline styles so the background
+   video behind it becomes visible. The dark scrim div in App.tsx handles
+   readability — we only need the section itself to be transparent.
+   ─────────────────────────────────────────────────────────────────────────── */
+[data-name="01_Section_Intro"] {
+  background-image: none !important;
+  background-color: transparent !important;
+}
+
+/* ── BloomBlossom overlay — close button reposition ─────────────────────────
+   The import hardcodes left-[1829px] top-[71px] from the Figma 1920px canvas.
+   Override to right-anchored positioning so it stays on-screen at all widths.
+   ─────────────────────────────────────────────────────────────────────────── */
+[data-name="bytesize:close"] {
+  left: auto !important;
+  right: 3rem;
+  top: 2.5rem;
+}
+
+/* ── Line name tabs — clickable cursor ───────────────────────────────────────
+   Bloom:    data-name="Line_Name"     (Blossom) / "Bloom_Line" (Aire)
+   The Line: data-name="The Line_Line" (Rope / String / Pleats)
+   ─────────────────────────────────────────────────────────────────────────── */
+[data-name="Line_Name"] p,
+[data-name="Bloom_Line"] p,
+[data-name="The Line_Line"] p {
+  cursor: pointer;
+  user-select: none;
+  transition: opacity 0.2s ease;
+}
+[data-name="Line_Name"] p:hover,
+[data-name="Bloom_Line"] p:hover,
+[data-name="The Line_Line"] p:hover {
+  opacity: 0.7;
+}
+
+/* Collection cards: pointer cursor + subtle hover */
+[data-name="01_Bloom"],
+[data-name="02_The_Line"],
+[data-name="03_Arc"],
+[data-name="04_Relief"],
+[data-name="05_Sunlit"] {
+  cursor: pointer;
+  -webkit-transition: min-width 1.2s cubic-bezier(.525, .06, .11, .995), max-width 1.2s cubic-bezier(.525, .06, .11, .995), -webkit-box-flex 1.2s cubic-bezier(.525, .06, .11, .995), opacity 0.3s ease, filter 0.3s ease;
+  transition: flex 1.2s cubic-bezier(.525, .06, .11, .995), min-width 1.2s cubic-bezier(.525, .06, .11, .995), max-width 1.2s cubic-bezier(.525, .06, .11, .995), opacity 0.3s ease, filter 0.3s ease;
+}
+[data-name="01_Bloom"]:hover,
+[data-name="02_The_Line"]:hover,
+[data-name="03_Arc"]:hover,
+[data-name="04_Relief"]:hover,
+[data-name="05_Sunlit"]:hover {
+  filter: brightness(1.12);
+}
+[data-name="01_Bloom"]:focus-visible,
+[data-name="02_The_Line"]:focus-visible,
+[data-name="03_Arc"]:focus-visible,
+[data-name="04_Relief"]:focus-visible,
+[data-name="05_Sunlit"]:focus-visible {
+  outline: 2px solid rgba(255,255,255,0.5);
+  outline-offset: -2px;
+}
+
+@theme {
+  --breakpoint-md: 1033px;
+}

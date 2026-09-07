@@ -1,0 +1,10 @@
+{
+  "description": "Organize and manage project guidelines efficiently with a dedicated markdown file to ensure consistent code practices throughout development.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

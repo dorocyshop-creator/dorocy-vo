@@ -1,0 +1,844 @@
+{
+  "meta": {
+    "project": "VO_DOROCY",
+    "sourceFile": "비첸자촬영필요제품_누락제품.xlsx",
+    "sourceSheet": "전량 반입 통합",
+    "totalCollections": 5,
+    "totalLines": 8,
+    "totalProducts": 81
+  },
+  "collections": [
+    {
+      "id": "bloom",
+      "name": "Bloom",
+      "description": "A scene where light gently blooms within nature.\nCapturing the vitality of flowers and air through Dorocy’s poetic jewelry.",
+      "productCount": 22,
+      "lines": [
+        {
+          "id": "blossom",
+          "name": "BLOSSOM",
+          "sourceName": "블라썸",
+          "description": "The moment a flower comes into bloom",
+          "productCount": 13,
+          "products": [
+            {
+              "no": 1,
+              "displayNo": "01",
+              "sourceName": "14k,18k 루미 블라썸 펜던트(랩 다이아몬드)",
+              "englishName": "14K, 18K Lumi Blossom Pendant (Lab-Grown Diamond)",
+              "folderName": "01_14K_18K_Lumi_Blossom_Pendant_Lab_Grown_Diamond",
+              "imageDirectory": "images/collections/bloom/blossom/01_14K_18K_Lumi_Blossom_Pendant_Lab_Grown_Diamond.jpg",
+              "summaryKo": "햇살을 머금은 벚꽃의 부드러운 빛에서 영감을 받은 디자인입니다. 마퀴즈컷과 라운드컷 랩 다이아몬드를 조화롭게 세팅해 꽃잎이 흩날리는 듯한 화사한 반짝임을 표현했으며, 부드럽게 퍼지는 실루엣과 풍성한 광채가 어우러져 우아하고 여성스러운 분위기를 완성합니다.",
+              "summaryEn": "Inspired by the soft light of cherry blossoms bathed in sunlight, this design harmoniously sets marquise-cut and round-cut lab-grown diamonds to express a bright sparkle reminiscent of fluttering petals. Softly spreading silhouettes and rich brilliance come together to create an elegant, feminine atmosphere."
+            },
+            {
+              "no": 2,
+              "displayNo": "02",
+              "sourceName": "14k,18k 루미 블라썸 목걸이(랩 다이아몬드)",
+              "englishName": "14K, 18K Lumi Blossom Necklace (Lab-Grown Diamond)",
+              "folderName": "02_14K_18K_Lumi_Blossom_Necklace_Lab_Grown_Diamond",
+              "imageDirectory": "images/collections/bloom/blossom/02_14K_18K_Lumi_Blossom_Necklace_Lab_Grown_Diamond.jpg",
+              "summaryKo": "햇살을 머금은 벚꽃의 부드러운 빛에서 영감을 받은 디자인입니다. 마퀴즈컷과 라운드컷 랩 다이아몬드를 조화롭게 세팅해 꽃잎이 흩날리는 듯한 화사한 반짝임을 표현했으며, 부드럽게 퍼지는 실루엣과 풍성한 광채가 어우러져 우아하고 여성스러운 분위기를 완성합니다.",
+              "summaryEn": "Inspired by the soft light of cherry blossoms bathed in sunlight, this design harmoniously sets marquise-cut and round-cut lab-grown diamonds to express a bright sparkle reminiscent of fluttering petals. Softly spreading silhouettes and rich brilliance come together to create an elegant, feminine atmosphere."
+            },
+            {
+              "no": 3,
+              "displayNo": "03",
+              "sourceName": "14k,18k 루미 블라썸 귀걸이(랩 다이아몬드)",
+              "englishName": "14K, 18K Lumi Blossom Earrings (Lab-Grown Diamond)",
+              "folderName": "03_14K_18K_Lumi_Blossom_Earrings_Lab_Grown_Diamond",
+              "imageDirectory": "images/collections/bloom/blossom/03_14K_18K_Lumi_Blossom_Earrings_Lab_Grown_Diamond.jpg",
+              "summaryKo": "햇살을 머금은 벚꽃의 부드러운 빛에서 영감을 받은 디자인입니다. 마퀴즈컷과 라운드컷 랩 다이아몬드를 조화롭게 세팅해 꽃잎이 흩날리는 듯한 화사한 반짝임을 표현했으며, 부드럽게 퍼지는 실루엣과 풍성한 광채가 어우러져 우아하고 여성스러운 분위기를 완성합니다.",
+              "summaryEn": "Inspired by the soft light of cherry blossoms bathed in sunlight, this design harmoniously sets marquise-cut and round-cut lab-grown diamonds to express a bright sparkle reminiscent of fluttering petals. Softly spreading silhouettes and rich brilliance come together to create an elegant, feminine atmosphere."
+            },
+            {
+              "no": 4,
+              "displayNo": "04",
+              "sourceName": "14k,18k 플로 블라썸 레이스 목걸이(랩 다이아몬드)",
+              "englishName": "14K, 18K Flo Blossom Lace Necklace (Lab-Grown Diamond)",
+              "folderName": "04_14K_18K_Flo_Blossom_Lace_Necklace_Lab_Grown_Diamond",
+              "imageDirectory": "images/collections/bloom/blossom/04_14K_18K_Flo_Blossom_Lace_Necklace_Lab_Grown_Diamond.jpg",
+              "summaryKo": "라틴어 ‘꽃이 피다’를 뜻하는 Floreo에서 유래한 이름으로, 벚꽃이 만개하는 순간의 아름다움을 담았습니다. 만개한 벚꽃잎을 연상시키는 부드러운 곡선을 발물림 쉐입으로 섬세하게 구현하고, 랩 다이아몬드 세팅으로 은은하면서도 화사한 광채를 더했습니다. 정돈된 꽃잎 형태와 정제된 광채가 어우러져 클래식하고 세련된 분위기를 완성합니다.",
+              "summaryEn": "Derived from the Latin Floreo, meaning “to bloom,” this design captures the beauty of cherry blossoms in full bloom. Soft curves reminiscent of petals are delicately realized with prong settings and lab-grown diamonds for a subtle yet brilliant glow. Neat petal forms and refined brilliance combine for a classic, sophisticated mood."
+            },
+            {
+              "no": 5,
+              "displayNo": "05",
+              "sourceName": "14k,18k 플로 블라썸 레이스 팔찌(랩 다이아몬드)",
+              "englishName": "14K, 18K Flo Blossom Lace Bracelet (Lab-Grown Diamond)",
+              "folderName": "05_14K_18K_Flo_Blossom_Lace_Bracelet_Lab_Grown_Diamond",
+              "imageDirectory": "images/collections/bloom/blossom/05_14K_18K_Flo_Blossom_Lace_Bracelet_Lab_Grown_Diamond.jpg",
+              "summaryKo": "라틴어 ‘꽃이 피다’를 뜻하는 Floreo에서 유래한 이름으로, 벚꽃이 만개하는 순간의 아름다움을 담았습니다. 만개한 벚꽃잎을 연상시키는 부드러운 곡선을 발물림 쉐입으로 섬세하게 구현하고, 랩 다이아몬드 세팅으로 은은하면서도 화사한 광채를 더했습니다. 정돈된 꽃잎 형태와 정제된 광채가 어우러져 클래식하고 세련된 분위기를 완성합니다.",
+              "summaryEn": "Derived from the Latin Floreo, meaning “to bloom,” this design captures the beauty of cherry blossoms in full bloom. Soft curves reminiscent of petals are delicately realized with prong settings and lab-grown diamonds for a subtle yet brilliant glow. Neat petal forms and refined brilliance combine for a classic, sophisticated mood."
+            },
+            {
+              "no": 6,
+              "displayNo": "06",
+              "sourceName": "14k,18k 플로 블라썸 테니스 목걸이(랩 다이아몬드)",
+              "englishName": "14K, 18K Flo Blossom Tennis Necklace (Lab-Grown Diamond)",
+              "folderName": "06_14K_18K_Flo_Blossom_Tennis_Necklace_Lab_Grown_Diamond",
+              "imageDirectory": "images/collections/bloom/blossom/06_14K_18K_Flo_Blossom_Tennis_Necklace_Lab_Grown_Diamond.jpg",
+              "summaryKo": "라틴어 ‘꽃이 피다’를 뜻하는 Floreo에서 유래한 이름으로, 벚꽃이 만개하는 순간의 아름다움을 담았습니다. 만개한 벚꽃잎을 연상시키는 부드러운 곡선을 발물림 쉐입으로 섬세하게 구현하고, 랩 다이아몬드 세팅으로 은은하면서도 화사한 광채를 더했습니다. 정돈된 꽃잎 형태와 정제된 광채가 어우러져 클래식하고 세련된 분위기를 완성합니다.",
+              "summaryEn": "Derived from the Latin Floreo, meaning “to bloom,” this design captures the beauty of cherry blossoms in full bloom. Soft curves reminiscent of petals are delicately realized with prong settings and lab-grown diamonds for a subtle yet brilliant glow. Neat petal forms and refined brilliance combine for a classic, sophisticated mood."
+            },
+            {
+              "no": 7,
+              "displayNo": "07",
+              "sourceName": "14k,18k 플로 블라썸 테니스 팔찌(랩 다이아몬드)",
+              "englishName": "14K, 18K Flo Blossom Tennis Bracelet (Lab-Grown Diamond)",
+              "folderName": "07_14K_18K_Flo_Blossom_Tennis_Bracelet_Lab_Grown_Diamond",
+              "imageDirectory": "images/collections/bloom/blossom/07_14K_18K_Flo_Blossom_Tennis_Bracelet_Lab_Grown_Diamond.jpg",
+              "summaryKo": "라틴어 ‘꽃이 피다’를 뜻하는 Floreo에서 유래한 이름으로, 벚꽃이 만개하는 순간의 아름다움을 담았습니다. 만개한 벚꽃잎을 연상시키는 부드러운 곡선을 발물림 쉐입으로 섬세하게 구현하고, 랩 다이아몬드 세팅으로 은은하면서도 화사한 광채를 더했습니다. 정돈된 꽃잎 형태와 정제된 광채가 어우러져 클래식하고 세련된 분위기를 완성합니다.",
+              "summaryEn": "Derived from the Latin Floreo, meaning “to bloom,” this design captures the beauty of cherry blossoms in full bloom. Soft curves reminiscent of petals are delicately realized with prong settings and lab-grown diamonds for a subtle yet brilliant glow. Neat petal forms and refined brilliance combine for a classic, sophisticated mood."
+            },
+            {
+              "no": 93,
+              "displayNo": "93",
+              "sourceName": "14k,18k 엘르 블라썸 체인 목걸이",
+              "englishName": "14K, 18K Elle Blossom Chain Necklace",
+              "folderName": "93_14K_18K_Elle_Blossom_Chain_Necklace",
+              "imageDirectory": "images/collections/bloom/blossom/93_14k,18k 엘르 블라썸 체인 목걸이.jpg",
+              "summaryKo": "길고 추운 겨울을 지나 새로운 시작을 알리는 봄, 피어나는 벚꽃을 표현한 심플하고 세련된 디자인입니다.",
+              "summaryEn": "A simple, refined design expressing spring and blooming cherry blossoms—the promise of a new beginning after a long, cold winter."
+            },
+            {
+              "no": 131,
+              "displayNo": "131",
+              "sourceName": "14k,18k 플로 블라썸 반지(랩 다이아몬드)",
+              "englishName": "14K, 18K Flo Blossom Ring (Lab-Grown Diamond)",
+              "folderName": "131_14K_18K_Flo_Blossom_Ring_Lab_Grown_Diamond",
+              "imageDirectory": "images/collections/bloom/blossom/131_14K_18K_Flo_Blossom_Ring_Lab_Grown_Diamond.jpg",
+              "summaryKo": "라틴어 ‘꽃이 피다’를 뜻하는 Floreo에서 유래한 이름으로, 벚꽃이 만개하는 순간의 아름다움을 담았습니다. 만개한 벚꽃잎을 연상시키는 부드러운 곡선을 발물림 쉐입으로 섬세하게 구현하고, 랩 다이아몬드 세팅으로 은은하면서도 화사한 광채를 더했습니다. 정돈된 꽃잎 형태와 정제된 광채가 어우러져 클래식하고 세련된 분위기를 완성합니다.",
+              "summaryEn": "Derived from the Latin Floreo, meaning “to bloom,” this design captures the beauty of cherry blossoms in full bloom. Soft curves reminiscent of petals are delicately realized with prong settings and lab-grown diamonds for a subtle yet brilliant glow. Neat petal forms and refined brilliance combine for a classic, sophisticated mood."
+            },
+            {
+              "no": 132,
+              "displayNo": "132",
+              "sourceName": "14k,18k 플로 블라썸 목걸이(랩 다이아몬드)",
+              "englishName": "14K, 18K Flo Blossom Necklace (Lab-Grown Diamond)",
+              "folderName": "132_14K_18K_Flo_Blossom_Necklace_Lab_Grown_Diamond",
+              "imageDirectory": "images/collections/bloom/blossom/132_14K_18K_Flo_Blossom_Necklace_Lab_Grown_Diamond.jpg",
+              "summaryKo": "라틴어 ‘꽃이 피다’를 뜻하는 Floreo에서 유래한 이름으로, 벚꽃이 만개하는 순간의 아름다움을 담았습니다. 만개한 벚꽃잎을 연상시키는 부드러운 곡선을 발물림 쉐입으로 섬세하게 구현하고, 랩 다이아몬드 세팅으로 은은하면서도 화사한 광채를 더했습니다. 정돈된 꽃잎 형태와 정제된 광채가 어우러져 클래식하고 세련된 분위기를 완성합니다.",
+              "summaryEn": "Derived from the Latin Floreo, meaning “to bloom,” this design captures the beauty of cherry blossoms in full bloom. Soft curves reminiscent of petals are delicately realized with prong settings and lab-grown diamonds for a subtle yet brilliant glow. Neat petal forms and refined brilliance combine for a classic, sophisticated mood."
+            },
+            {
+              "no": 133,
+              "displayNo": "133",
+              "sourceName": "14k,18k 플로 블라썸 이어커프(랩 다이아몬드)(1개)",
+              "englishName": "14K, 18K Flo Blossom Ear Cuff (Lab-Grown Diamond) (1 Piece)",
+              "folderName": "133_14K_18K_Flo_Blossom_Ear_Cuff_Lab_Grown_Diamond_1_Piece",
+              "imageDirectory": "images/collections/bloom/blossom/133_14K_18K_Flo_Blossom_Ear_Cuff_Lab_Grown_Diamond_1_Piece.jpg",
+              "summaryKo": "라틴어 ‘꽃이 피다’를 뜻하는 Floreo에서 유래한 이름으로, 벚꽃이 만개하는 순간의 아름다움을 담았습니다. 만개한 벚꽃잎을 연상시키는 부드러운 곡선을 발물림 쉐입으로 섬세하게 구현하고, 랩 다이아몬드 세팅으로 은은하면서도 화사한 광채를 더했습니다. 정돈된 꽃잎 형태와 정제된 광채가 어우러져 클래식하고 세련된 분위기를 완성합니다.",
+              "summaryEn": "Derived from the Latin Floreo, meaning “to bloom,” this design captures the beauty of cherry blossoms in full bloom. Soft curves reminiscent of petals are delicately realized with prong settings and lab-grown diamonds for a subtle yet brilliant glow. Neat petal forms and refined brilliance combine for a classic, sophisticated mood."
+            },
+            {
+              "no": 134,
+              "displayNo": "134",
+              "sourceName": "14k,18k 플로 블라썸 귀걸이(랩 다이아몬드)",
+              "englishName": "14K, 18K Flo Blossom Earrings (Lab-Grown Diamond)",
+              "folderName": "134_14K_18K_Flo_Blossom_Earrings_Lab_Grown_Diamond",
+              "imageDirectory": "images/collections/bloom/blossom/134_14K_18K_Flo_Blossom_Earrings_Lab_Grown_Diamond.jpg",
+              "summaryKo": "라틴어 ‘꽃이 피다’를 뜻하는 Floreo에서 유래한 이름으로, 벚꽃이 만개하는 순간의 아름다움을 담았습니다. 만개한 벚꽃잎을 연상시키는 부드러운 곡선을 발물림 쉐입으로 섬세하게 구현하고, 랩 다이아몬드 세팅으로 은은하면서도 화사한 광채를 더했습니다. 정돈된 꽃잎 형태와 정제된 광채가 어우러져 클래식하고 세련된 분위기를 완성합니다.",
+              "summaryEn": "Derived from the Latin Floreo, meaning “to bloom,” this design captures the beauty of cherry blossoms in full bloom. Soft curves reminiscent of petals are delicately realized with prong settings and lab-grown diamonds for a subtle yet brilliant glow. Neat petal forms and refined brilliance combine for a classic, sophisticated mood."
+            },
+            {
+              "no": 135,
+              "displayNo": "135",
+              "sourceName": "14k,18k 플로 블라썸 롱 귀걸이(랩 다이아몬드)",
+              "englishName": "14K, 18K Flo Blossom Long Earrings (Lab-Grown Diamond)",
+              "folderName": "135_14K_18K_Flo_Blossom_Long_Earrings_Lab_Grown_Diamond",
+              "imageDirectory": "images/collections/bloom/blossom/135_14K_18K_Flo_Blossom_Long_Earrings_Lab_Grown_Diamond.jpg",
+              "summaryKo": "라틴어 ‘꽃이 피다’를 뜻하는 Floreo에서 유래한 이름으로, 벚꽃이 만개하는 순간의 아름다움을 담았습니다. 만개한 벚꽃잎을 연상시키는 부드러운 곡선을 발물림 쉐입으로 섬세하게 구현하고, 랩 다이아몬드 세팅으로 은은하면서도 화사한 광채를 더했습니다. 정돈된 꽃잎 형태와 정제된 광채가 어우러져 클래식하고 세련된 분위기를 완성합니다.",
+              "summaryEn": "Derived from the Latin Floreo, meaning “to bloom,” this design captures the beauty of cherry blossoms in full bloom. Soft curves reminiscent of petals are delicately realized with prong settings and lab-grown diamonds for a subtle yet brilliant glow. Neat petal forms and refined brilliance combine for a classic, sophisticated mood."
+            }
+          ]
+        },
+        {
+          "id": "aire",
+          "name": "AIRE",
+          "sourceName": "아이레",
+          "description": "The natural flow of textures, like the wind",
+          "productCount": 9,
+          "products": [
+            {
+              "no": 8,
+              "displayNo": "08",
+              "sourceName": "14k,18k 그랜드 루체 아이레 나비 목걸이(랩 다이아몬드)",
+              "englishName": "14K, 18K Grand Luche Aire Butterfly Necklace (Lab-Grown Diamond)",
+              "folderName": "08_14K_18K_Grand_Luche_Aire_Butterfly_Necklace_Lab_Grown_Diamond",
+              "imageDirectory": "images/collections/bloom/aire/08_14K_18K_Grand_Luche_Aire_Butterfly_Necklace_Lab_Grown_Diamond.jpg",
+              "summaryKo": "빛에서 영감을 받은 나비 모티브 디자인으로, 빛을 의미하는 Luce의 미학을 담아 부드럽게 퍼지는 빛의 이미지를 표현했습니다. 빛이 퍼져나가는 듯한 입체적인 날개 텍스처와 페어컷 랩 다이아몬드가 은은한 반짝임을 선사하며, 유려한 나비 형태와 정교한 빛의 표현이 어우러져 화사하고 세련된 분위기를 연출합니다.",
+              "summaryEn": "A butterfly motif inspired by light, capturing the aesthetic of Luce through images of softly spreading radiance. Three-dimensional wing textures and pear-cut lab-grown diamonds add subtle sparkle, while flowing butterfly forms and delicate light expressions create a bright, refined atmosphere."
+            },
+            {
+              "no": 9,
+              "displayNo": "09",
+              "sourceName": "14k,18k 루체 아이레 나비 드롭 링귀걸이(랩 다이아몬드)",
+              "englishName": "14K, 18K Luche Aire Butterfly Drop Hoop Earrings (Lab-Grown Diamond)",
+              "folderName": "09_14K_18K_Luche_Aire_Butterfly_Drop_Hoop_Earrings_Lab_Grown_Diamond",
+              "imageDirectory": "images/collections/bloom/aire/09_14K_18K_Luche_Aire_Butterfly_Drop_Hoop_Earrings_Lab_Grown_Diamond.jpg",
+              "summaryKo": "빛에서 영감을 받은 나비 모티브 디자인으로, 빛을 의미하는 Luce의 미학을 담아 부드럽게 퍼지는 빛의 이미지를 표현했습니다. 빛이 퍼져나가는 듯한 입체적인 날개 텍스처와 페어컷 랩 다이아몬드가 은은한 반짝임을 선사하며, 유려한 나비 형태와 정교한 빛의 표현이 어우러져 화사하고 세련된 분위기를 연출합니다.",
+              "summaryEn": "A butterfly motif inspired by light, capturing the aesthetic of Luce through images of softly spreading radiance. Three-dimensional wing textures and pear-cut lab-grown diamonds add subtle sparkle, while flowing butterfly forms and delicate light expressions create a bright, refined atmosphere."
+            },
+            {
+              "no": 10,
+              "displayNo": "10",
+              "sourceName": "14k,18k 루체 아이레 나비 드롭 반지(랩 다이아몬드)",
+              "englishName": "14K, 18K Luche Aire Butterfly Drop Ring (Lab-Grown Diamond)",
+              "folderName": "10_14K_18K_Luche_Aire_Butterfly_Drop_Ring_Lab_Grown_Diamond",
+              "imageDirectory": "images/collections/bloom/aire/10_14K_18K_Luche_Aire_Butterfly_Drop_Ring_Lab_Grown_Diamond.jpg",
+              "summaryKo": "빛에서 영감을 받은 나비 모티브 디자인으로, 빛을 의미하는 Luce의 미학을 담아 부드럽게 퍼지는 빛의 이미지를 표현했습니다. 빛이 퍼져나가는 듯한 입체적인 날개 텍스처와 페어컷 랩 다이아몬드가 은은한 반짝임을 선사하며, 유려한 나비 형태와 정교한 빛의 표현이 어우러져 화사하고 세련된 분위기를 연출합니다.",
+              "summaryEn": "A butterfly motif inspired by light, capturing the aesthetic of Luce through images of softly spreading radiance. Three-dimensional wing textures and pear-cut lab-grown diamonds add subtle sparkle, while flowing butterfly forms and delicate light expressions create a bright, refined atmosphere."
+            },
+            {
+              "no": 44,
+              "displayNo": "44",
+              "sourceName": "14k,18k 델라 아이레 나비 목걸이(랩 다이아몬드)",
+              "englishName": "14K, 18K Della Aire Butterfly Necklace (Lab-Grown Diamond)",
+              "folderName": "44_14K_18K_Della_Aire_Butterfly_Necklace_Lab_Grown_Diamond",
+              "imageDirectory": "images/collections/bloom/aire/44_14K_18K_Della_Aire_Butterfly_Necklace_Lab_Grown_Diamond.jpg",
+              "summaryKo": "나비가 머무는 순간의 실루엣을 담은 디자인입니다. 마퀴즈컷 랩 다이아몬드를 입체적으로 세팅해 우아한 날개 형상의 반짝임이 돋보이며, 길게 뻗은 날개 라인과 마퀴즈컷 특유의 실루엣이 움직임에 따라 섬세하고 입체적인 광채를 보여줍니다. 일상부터 특별한 순간까지 자연스럽게 어우러지는 심플하고 세련된 분위기를 더합니다.",
+              "summaryEn": "A design capturing the silhouette of a butterfly at rest. Three-dimensionally set marquise-cut lab-grown diamonds highlight elegant wing-shaped sparkle, while elongated wing lines and marquise silhouettes reveal delicate, dimensional brilliance with movement. A simple, refined mood that suits both everyday wear and special moments."
+            },
+            {
+              "no": 45,
+              "displayNo": "45",
+              "sourceName": "14k,18k 샤인 델라 아이레 나비 목걸이(랩 다이아몬드)",
+              "englishName": "14K, 18K Shine Della Aire Butterfly Necklace (Lab-Grown Diamond)",
+              "folderName": "45_14K_18K_Shine_Della_Aire_Butterfly_Necklace_Lab_Grown_Diamond",
+              "imageDirectory": "images/collections/bloom/aire/45_14K_18K_Shine_Della_Aire_Butterfly_Necklace_Lab_Grown_Diamond.jpg",
+              "summaryKo": "나비가 머무는 순간의 실루엣을 담은 디자인입니다. 마퀴즈컷 랩 다이아몬드를 입체적으로 세팅해 우아한 날개 형상의 반짝임이 돋보이며, 한쪽 날개만 펼쳐진 듯한 비대칭 구성과 스톤 세팅이 빛의 흐름과 움직임에 따라 더욱 섬세한 광채를 전합니다. 심플하면서도 세련된 분위기를 더합니다.",
+              "summaryEn": "A design capturing the silhouette of a butterfly at rest. Three-dimensionally set marquise-cut lab-grown diamonds highlight elegant wing-shaped sparkle, while an asymmetrical composition—as if only one wing were spread—and stone settings deliver delicate brilliance that follows the flow of light and movement. Adds a simple yet refined atmosphere."
+            },
+            {
+              "no": 46,
+              "displayNo": "46",
+              "sourceName": "14k 델라 아이레 나비 피어싱(랩 다이아몬드)(1개)",
+              "englishName": "14K Della Aire Butterfly Piercing (Lab-Grown Diamond) (1 Piece)",
+              "folderName": "46_14K_Della_Aire_Butterfly_Piercing_Lab_Grown_Diamond_1_Piece",
+              "imageDirectory": "images/collections/bloom/aire/46_14K_Della_Aire_Butterfly_Piercing_Lab_Grown_Diamond_1_Piece.jpg",
+              "summaryKo": "나비가 머무는 순간의 실루엣을 담은 디자인입니다. 마퀴즈컷 랩 다이아몬드를 입체적으로 세팅해 우아한 날개 형상의 반짝임이 돋보이며, 길게 뻗은 날개 라인과 마퀴즈컷 특유의 실루엣이 움직임에 따라 섬세하고 입체적인 광채를 보여줍니다. 일상부터 특별한 순간까지 자연스럽게 어우러지는 심플하고 세련된 분위기를 더합니다.",
+              "summaryEn": "A design capturing the silhouette of a butterfly at rest. Three-dimensionally set marquise-cut lab-grown diamonds highlight elegant wing-shaped sparkle, while elongated wing lines and marquise silhouettes reveal delicate, dimensional brilliance with movement. A simple, refined mood that suits both everyday wear and special moments."
+            },
+            {
+              "no": 47,
+              "displayNo": "47",
+              "sourceName": "14k,18k 델라 아이레 나비 반지(랩 다이아몬드)",
+              "englishName": "14K, 18K Della Aire Butterfly Ring (Lab-Grown Diamond)",
+              "folderName": "47_14K_18K_Della_Aire_Butterfly_Ring_Lab_Grown_Diamond",
+              "imageDirectory": "images/collections/bloom/aire/47_14K_18K_Della_Aire_Butterfly_Ring_Lab_Grown_Diamond.jpg",
+              "summaryKo": "나비가 머무는 순간의 실루엣을 담은 디자인입니다. 마퀴즈컷 랩 다이아몬드를 입체적으로 세팅해 우아한 날개 형상의 반짝임이 돋보이며, 길게 뻗은 날개 라인과 마퀴즈컷 특유의 실루엣이 움직임에 따라 섬세하고 입체적인 광채를 보여줍니다. 일상부터 특별한 순간까지 자연스럽게 어우러지는 심플하고 세련된 분위기를 더합니다.",
+              "summaryEn": "A design capturing the silhouette of a butterfly at rest. Three-dimensionally set marquise-cut lab-grown diamonds highlight elegant wing-shaped sparkle, while elongated wing lines and marquise silhouettes reveal delicate, dimensional brilliance with movement. A simple, refined mood that suits both everyday wear and special moments."
+            },
+            {
+              "no": 48,
+              "displayNo": "48",
+              "sourceName": "14k,18k 델라 아이레 나비 귀걸이(랩 다이아몬드)",
+              "englishName": "14K, 18K Della Aire Butterfly Earrings (Lab-Grown Diamond)",
+              "folderName": "48_14K_18K_Della_Aire_Butterfly_Earrings_Lab_Grown_Diamond",
+              "imageDirectory": "images/collections/bloom/aire/48_14K_18K_Della_Aire_Butterfly_Earrings_Lab_Grown_Diamond.jpg",
+              "summaryKo": "나비가 머무는 순간의 실루엣을 담은 디자인입니다. 마퀴즈컷 랩 다이아몬드를 입체적으로 세팅해 우아한 날개 형상의 반짝임이 돋보이며, 길게 뻗은 날개 라인과 마퀴즈컷 특유의 실루엣이 움직임에 따라 섬세하고 입체적인 광채를 보여줍니다. 일상부터 특별한 순간까지 자연스럽게 어우러지는 심플하고 세련된 분위기를 더합니다.",
+              "summaryEn": "A design capturing the silhouette of a butterfly at rest. Three-dimensionally set marquise-cut lab-grown diamonds highlight elegant wing-shaped sparkle, while elongated wing lines and marquise silhouettes reveal delicate, dimensional brilliance with movement. A simple, refined mood that suits both everyday wear and special moments."
+            },
+            {
+              "no": 136,
+              "displayNo": "136",
+              "sourceName": "14k,18k 루체 아이레 나비 목걸이(랩 다이아몬드)",
+              "englishName": "14K, 18K Luche Aire Butterfly Necklace (Lab-Grown Diamond)",
+              "folderName": "136_14K_18K_Luche_Aire_Butterfly_Necklace_Lab_Grown_Diamond",
+              "imageDirectory": "images/collections/bloom/aire/136_14K_18K_Luche_Aire_Butterfly_Necklace_Lab_Grown_Diamond.jpg",
+              "summaryKo": "빛에서 영감을 받은 나비 모티브 디자인으로, 빛을 의미하는 Luce의 미학을 담아 부드럽게 퍼지는 빛의 이미지를 표현했습니다. 빛이 퍼져나가는 듯한 입체적인 날개 텍스처와 페어컷 랩 다이아몬드가 은은한 반짝임을 선사하며, 유려한 나비 형태와 정교한 빛의 표현이 어우러져 화사하고 세련된 분위기를 연출합니다.",
+              "summaryEn": "A butterfly motif inspired by light, capturing the aesthetic of Luce through images of softly spreading radiance. Three-dimensional wing textures and pear-cut lab-grown diamonds add subtle sparkle, while flowing butterfly forms and delicate light expressions create a bright, refined atmosphere."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the_line",
+      "name": "The Line",
+      "description": "Flowing lines and repeating textures, carried by light.\nInterwoven and folded structures unfold as a singular visual language.",
+      "productCount": 28,
+      "lines": [
+        {
+          "id": "rope",
+          "name": "ROPE",
+          "sourceName": "로프",
+          "description": "Coiling structure",
+          "productCount": 9,
+          "products": [
+            {
+              "no": 86,
+              "displayNo": "86",
+              "sourceName": "14k,18k 로프 랩 다이아몬드 반지",
+              "englishName": "14K, 18K Rope Lab-Grown Diamond Ring",
+              "folderName": "86_14K_18K_Rope_Lab_Grown_Diamond_Ring",
+              "imageDirectory": "images/collections/the_line/rope/86_14K_18K_Rope_Lab_Grown_Diamond_Ring.jpg",
+              "summaryKo": "클래식하면서도 모던한 스타일로, 로프 라인을 따라 랩 그로운 다이아몬드를 촘촘하게 세팅해 볼륨감 있는 표현을 완성했습니다. 로프의 형태와 디테일을 정교하고 입체적인 쉐입으로 구현해 고급스럽고 세련된 무드를 연출하며, 도톰한 프롱 디자인으로 다이아몬드의 아름다운 광채를 더합니다. 심플하고 깔끔한 실루엣이 다양한 스타일에 세련된 포인트가 됩니다.",
+              "summaryEn": "A classic yet modern style with lab-grown diamonds closely set along rope-like lines for a voluminous expression. Rope form and detail are rendered in a refined, three-dimensional shape for a luxurious, sophisticated mood, while thick prong settings enhance the diamonds’ beautiful sparkle. A simple, clean silhouette adds a refined accent to various styles."
+            },
+            {
+              "no": 87,
+              "displayNo": "87",
+              "sourceName": "14k,18k 로프 랩 다이아몬드 링귀걸이",
+              "englishName": "14K, 18K Rope (Lab-Grown Diamond) Hoop Earrings",
+              "folderName": "87_14K_18K_Rope_Lab_Grown_Diamond_Hoop_Earrings",
+              "imageDirectory": "images/collections/the_line/rope/87_14K_18K_Rope_Lab_Grown_Diamond_Hoop_Earrings.jpg",
+              "summaryKo": "클래식하면서도 모던한 스타일로, 로프 라인을 따라 랩 그로운 다이아몬드를 촘촘하게 세팅해 볼륨감 있는 표현을 완성했습니다. 로프의 형태와 디테일을 정교하고 입체적인 쉐입으로 구현해 고급스럽고 세련된 무드를 연출하며, 도톰한 프롱 디자인으로 다이아몬드의 아름다운 광채를 더합니다. 심플하고 깔끔한 실루엣이 다양한 스타일에 세련된 포인트가 됩니다.",
+              "summaryEn": "A classic yet modern style with lab-grown diamonds closely set along rope-like lines for a voluminous expression. Rope form and detail are rendered in a refined, three-dimensional shape for a luxurious, sophisticated mood, while thick prong settings enhance the diamonds’ beautiful sparkle. A simple, clean silhouette adds a refined accent to various styles."
+            },
+            {
+              "no": 88,
+              "displayNo": "88",
+              "sourceName": "14k,18k 로프 랩 다이아몬드 뱅글 팔찌",
+              "englishName": "14K, 18K Rope Lab-Grown Diamond Bangle Bracelet",
+              "folderName": "88_14K_18K_Rope_Lab_Grown_Diamond_Bangle_Bracelet",
+              "imageDirectory": "images/collections/the_line/rope/88_14K_18K_Rope_Lab_Grown_Diamond_Bangle_Bracelet.jpg",
+              "summaryKo": "클래식하면서도 모던한 스타일로, 로프 라인을 따라 랩 그로운 다이아몬드를 촘촘하게 세팅해 볼륨감 있는 표현을 완성했습니다. 로프의 형태와 디테일을 정교하고 입체적인 쉐입으로 구현해 고급스럽고 세련된 무드를 연출하며, 도톰한 프롱 디자인으로 다이아몬드의 아름다운 광채를 더합니다. 심플하고 깔끔한 실루엣이 다양한 스타일에 세련된 포인트가 됩니다.",
+              "summaryEn": "A classic yet modern style with lab-grown diamonds closely set along rope-like lines for a voluminous expression. Rope form and detail are rendered in a refined, three-dimensional shape for a luxurious, sophisticated mood, while thick prong settings enhance the diamonds’ beautiful sparkle. A simple, clean silhouette adds a refined accent to various styles."
+            },
+            {
+              "no": 89,
+              "displayNo": "89",
+              "sourceName": "14k,18k 로프 랩 다이아몬드 모아링 펜던트(4type)",
+              "englishName": "14K, 18K Rope (Lab-Grown Diamond) Moiring Pendant (4 Types)",
+              "folderName": "89_14K_18K_Rope_Lab_Grown_Diamond_Moiring_Pendant_4_Type",
+              "imageDirectory": "images/collections/the_line/rope/89_14K_18K_Rope_Lab_Grown_Diamond_Moiring_Pendant_4_Type.jpg",
+              "summaryKo": "클래식하면서도 모던한 스타일로, 로프 라인을 따라 랩 그로운 다이아몬드를 촘촘하게 세팅해 볼륨감 있는 표현을 완성했습니다. 로프의 형태와 디테일을 정교하고 입체적인 쉐입으로 구현해 고급스럽고 세련된 무드를 연출하며, 도톰한 프롱 디자인으로 다이아몬드의 아름다운 광채를 더합니다. 심플하고 깔끔한 실루엣이 다양한 스타일에 세련된 포인트가 됩니다.",
+              "summaryEn": "A classic yet modern style with lab-grown diamonds closely set along rope-like lines for a voluminous expression. Rope form and detail are rendered in a refined, three-dimensional shape for a luxurious, sophisticated mood, while thick prong settings enhance the diamonds’ beautiful sparkle. A simple, clean silhouette adds a refined accent to various styles."
+            },
+            {
+              "no": 114,
+              "displayNo": "114",
+              "sourceName": "14k,18k 로프 벨리 천연석 반지(랩 다이아몬드)(3type)",
+              "englishName": "14K, 18K Rope Belly Natural Stone Ring (Lab-Grown Diamond) (3 Types)",
+              "folderName": "114_14K_18K_Rope_Belly_Natural_Stone_Ring_Lab_Grown_Diamond_3_Type_Red",
+              "imageDirectory": "images/collections/the_line/rope/114_14K_18K_Rope_Belly_Natural_Stone_Ring_Lab_Grown_Diamond_3_Type_Red.jpg",
+              "summaryKo": "트리플 체인 밴드에 천연석 헤일로 참과 랩 다이아몬드 베젤 참이 세팅되었습니다. 입체감 있는 세 줄 체인이 독특한 질감을 연출하고, 움직임에 따라 흔들리는 참 장식이 생동감 있는 반짝임을 선사합니다. 깊이 있는 천연석의 색감과 다이아몬드의 광채가 어우러져 고급스러운 포인트를 완성합니다.",
+              "summaryEn": "Natural stone halo charms and lab-grown diamond bezel charms are set on a triple chain band. A three-dimensional triple-chain structure creates a distinctive texture, while swaying charm accents offer lively sparkle with every movement. Deep natural stone hues and diamond brilliance combine for a luxurious accent."
+            },
+            {
+              "no": 118,
+              "displayNo": "118",
+              "sourceName": "14k,18k 로프 벨리 천연석 링귀걸이(랩 다이아몬드)(3type) - 그린",
+              "englishName": "14K, 18K Rope Belly Natural Stone Hoop Earrings (Lab-Grown Diamond) (3 Types) Green",
+              "folderName": "118_14K_18K_Rope_Belly_Natural_Stone_Hoop_Earrings_Lab_Grown_Diamond_3_Type_Green",
+              "imageDirectory": "images/collections/the_line/rope/118_14K_18K_Rope_Belly_Natural_Stone_Hoop_Earrings_Lab_Grown_Diamond_3_Type_Green.jpg",
+              "summaryKo": "트리플 체인 밴드에 천연석 헤일로 참과 랩 다이아몬드 베젤 참이 세팅되었습니다. 입체감 있는 세 줄 체인이 독특한 질감을 연출하고, 움직임에 따라 흔들리는 참 장식이 생동감 있는 반짝임을 선사합니다. 깊이 있는 천연석의 색감과 다이아몬드의 광채가 어우러져 고급스러운 포인트를 완성합니다.",
+              "summaryEn": "Natural stone halo charms and lab-grown diamond bezel charms are set on a triple chain band. A three-dimensional triple-chain structure creates a distinctive texture, while swaying charm accents offer lively sparkle with every movement. Deep natural stone hues and diamond brilliance combine for a luxurious accent."
+            },
+            {
+              "no": 119,
+              "displayNo": "119",
+              "sourceName": "14k,18k 로프 벨리 천연석 목걸이(랩 다이아몬드)(3type) - 그린(에메랄드)",
+              "englishName": "14K, 18K Rope Belly Natural Stone Necklace (Lab-Grown Diamond) (3 Types) Green Emerald",
+              "folderName": "119_14K_18K_Rope_Belly_Natural_Stone_Necklace_Lab_Grown_Diamond_3_Type_Green_Emerald",
+              "imageDirectory": "images/collections/the_line/rope/119_14K_18K_Rope_Belly_Natural_Stone_Necklace_Lab_Grown_Diamond_3_Type_Green_Emerald.jpg",
+              "summaryKo": "트리플 체인 밴드에 천연석 헤일로 참과 랩 다이아몬드 베젤 참이 세팅되었습니다. 입체감 있는 세 줄 체인이 독특한 질감을 연출하고, 움직임에 따라 흔들리는 참 장식이 생동감 있는 반짝임을 선사합니다. 깊이 있는 천연석의 색감과 다이아몬드의 광채가 어우러져 고급스러운 포인트를 완성합니다.",
+              "summaryEn": "Natural stone halo charms and lab-grown diamond bezel charms are set on a triple chain band. A three-dimensional triple-chain structure creates a distinctive texture, while swaying charm accents offer lively sparkle with every movement. Deep natural stone hues and diamond brilliance combine for a luxurious accent."
+            }
+          ]
+        },
+        {
+          "id": "string",
+          "name": "STRING",
+          "sourceName": "스트링",
+          "description": "Flowing lines",
+          "productCount": 14,
+          "products": [
+            {
+              "no": 79,
+              "displayNo": "79",
+              "sourceName": "14k,18k 볼륨 포인트 스트링 체인 팔찌(랩 다이아몬드)(2type)",
+              "englishName": "14K, 18K Volume Point String Chain Bracelet (Lab-Grown Diamond) (2 Types)",
+              "folderName": "79_14K_18K_Volume_Point_String_Chain_Bracelet_Lab_Grown_Diamond_2_Type",
+              "imageDirectory": "images/collections/the_line/string/79_14K_18K_Volume_Point_String_Chain_Bracelet_Lab_Grown_Diamond_2_Type.jpg",
+              "summaryKo": "볼드한 골드 체인에 섬세한 스트링 텍스처를 더해 은은한 광택과 입체감을 연출합니다. 잠금장치에 랩 그로운 다이아몬드를 세팅해 고급스럽고 세련된 포인트를 더했으며, 볼륨감 있는 디자인으로 단독 착용만으로도 강렬한 존재감을 드러냅니다.",
+              "summaryEn": "A bold gold chain enhanced with delicate string texture creates subtle luster and dimension. A lab-grown diamond on the clasp adds a luxurious, refined accent, while the voluminous design makes a strong statement even when worn alone."
+            },
+            {
+              "no": 80,
+              "displayNo": "80",
+              "sourceName": "스트링 락 체인 팔찌(랩 다이아몬드)",
+              "englishName": "String Lock Chain Bracelet (Lab-Grown Diamond)",
+              "folderName": "80_String_Line_Chain_Bracelet_Detail_Reference_Image",
+              "imageDirectory": "images/collections/the_line/string/80_String_Line_Chain_Bracelet_Detail_Reference_Image.jpg",
+              "summaryKo": "오벌 링크가 이어지는 스트링 체인 중앙에 락 잠금장식을 배치한 라인입니다.\n잠금장식에는 랩그로운 다이아몬드를 세팅해 기능적인 요소를 디자인 포인트로 완성했습니다.\n옐로우골드와 내추럴화이트골드의 콤비 컬러로 구성됩니다.",
+              "summaryEn": "A line featuring a lock clasp in the center of a string chain with continuous oval links.\nLab-grown diamonds are set in the clasp, turning a functional element into a design point.\nIt consists of a combination of yellow gold and natural white gold."
+            },
+            {
+              "no": 81,
+              "displayNo": "81",
+              "sourceName": "스트링 락 체인 목걸이(랩 다이아몬드)",
+              "englishName": "String Lock Chain Necklace (Lab-Grown Diamond)",
+              "folderName": "81_String_Line_Chain_Necklace_Detail_Reference_Image",
+              "imageDirectory": "images/collections/the_line/string/81_String_Line_Chain_Necklace_Detail_Reference_Image.jpg",
+              "summaryKo": "오벌 링크가 이어지는 스트링 체인 중앙에 락 잠금장식을 배치한 라인입니다.\n잠금장식에는 랩그로운 다이아몬드를 세팅해 기능적인 요소를 디자인 포인트로 완성했습니다.\n옐로우골드와 내추럴화이트골드의 콤비 컬러로 구성됩니다.",
+              "summaryEn": "A line featuring a lock clasp in the center of a string chain with continuous oval links.\nLab-grown diamonds are set in the clasp, turning a functional element into a design point.\nIt consists of a combination of yellow gold and natural white gold."
+            },
+            {
+              "no": 82,
+              "displayNo": "82",
+              "sourceName": "14k,18k 스트링 마퀴즈컷 랩 다이아몬드 참 펜던트(5부/1캐럿)",
+              "englishName": "14K, 18K String Marquise-Cut (Lab-Grown Diamond) Charm Pendant (0.5 Carat / 1 Carat)",
+              "folderName": "82_14K_18K_String_Marquise_Cut_Lab_Grown_Diamond_Charm_Pendant_5pt_1_Carat",
+              "imageDirectory": "images/collections/the_line/string/82_14K_18K_String_Marquise_Cut_Lab_Grown_Diamond_Charm_Pendant_5pt_1_Carat.jpg",
+              "summaryKo": "스트링 결 라인으로 입체감을 더했으며, 마퀴즈컷 랩 다이아몬드를 베젤 라인으로 감싸 또렷한 빛과 우아한 분위기가 돋보입니다. 깔끔하게 떨어지는 실루엣으로 다양하게 매치하기 좋습니다.",
+              "summaryEn": "String texture lines add dimension, while a marquise-cut lab-grown diamond wrapped in a bezel line highlights clear light and an elegant mood. A clean silhouette that pairs well in many ways."
+            },
+            {
+              "no": 83,
+              "displayNo": "83",
+              "sourceName": "14k,18k 스트링 마퀴즈컷 랩 다이아몬드 링귀걸이(3부)",
+              "englishName": "14K, 18K String Marquise-Cut (Lab-Grown Diamond) Hoop Earrings (0.3 Carat)",
+              "folderName": "83_14K_18K_String_Marquise_Cut_Lab_Grown_Diamond_Hoop_Earrings_3pt",
+              "imageDirectory": "images/collections/the_line/string/83_14K_18K_String_Marquise_Cut_Lab_Grown_Diamond_Hoop_Earrings_3pt.jpg",
+              "summaryKo": "스트링 결 라인으로 입체감을 더했으며, 마퀴즈컷 랩 다이아몬드를 베젤 라인으로 감싸 또렷한 빛과 우아한 분위기가 돋보입니다. 깔끔하게 떨어지는 실루엣으로 다양하게 매치하기 좋습니다.",
+              "summaryEn": "String texture lines add dimension, while a marquise-cut lab-grown diamond wrapped in a bezel line highlights clear light and an elegant mood. A clean silhouette that pairs well in many ways."
+            },
+            {
+              "no": 84,
+              "displayNo": "84",
+              "sourceName": "14k,18k 스트링 마퀴즈컷 랩 다이아몬드 팔찌(5부)",
+              "englishName": "14K, 18K String Marquise-Cut (Lab-Grown Diamond) Bracelet (0.5 Carat)",
+              "folderName": "84_14K_18K_String_Marquise_Cut_Lab_Grown_Diamond_Bracelet_5pt",
+              "imageDirectory": "images/collections/the_line/string/84_14K_18K_String_Marquise_Cut_Lab_Grown_Diamond_Bracelet_5pt.jpg",
+              "summaryKo": "스트링 결 라인으로 입체감을 더했으며, 마퀴즈컷 랩 다이아몬드를 베젤 라인으로 감싸 또렷한 빛과 우아한 분위기가 돋보입니다. 깔끔하게 떨어지는 실루엣으로 다양하게 매치하기 좋습니다.",
+              "summaryEn": "String texture lines add dimension, while a marquise-cut lab-grown diamond wrapped in a bezel line highlights clear light and an elegant mood. A clean silhouette that pairs well in many ways."
+            },
+            {
+              "no": 85,
+              "displayNo": "85",
+              "sourceName": "14k,18k 스트링 마퀴즈컷 랩 다이아몬드 반지(5부/1캐럿)",
+              "englishName": "14K, 18K String Marquise-Cut Lab-Grown Diamond Ring (0.5 Carat / 1 Carat)",
+              "folderName": "85_14K_18K_String_Marquise_Cut_Lab_Grown_Diamond_Ring_5pt_1_Carat",
+              "imageDirectory": "images/collections/the_line/string/85_14K_18K_String_Marquise_Cut_Lab_Grown_Diamond_Ring_5pt_1_Carat.jpg",
+              "summaryKo": "스트링 결 라인으로 입체감을 더했으며, 마퀴즈컷 랩 다이아몬드를 베젤 라인으로 감싸 또렷한 빛과 우아한 분위기가 돋보입니다. 깔끔하게 떨어지는 실루엣으로 다양하게 매치하기 좋습니다.",
+              "summaryEn": "String texture lines add dimension, while a marquise-cut lab-grown diamond wrapped in a bezel line highlights clear light and an elegant mood. A clean silhouette that pairs well in many ways."
+            },
+            {
+              "no": 123,
+              "displayNo": "123",
+              "sourceName": "14k,18k 스트링 랩 다이아몬드 1캐럿 반지",
+              "englishName": "14K, 18K String (Lab-Grown Diamond) 1 Carat Ring",
+              "folderName": "123_14K_18K_String_Lab_Grown_Diamond_1_Carat_Ring",
+              "imageDirectory": "images/collections/the_line/string/123_14K_18K_String_Lab_Grown_Diamond_1_Carat_Ring.jpg",
+              "summaryKo": "입체적인 일자 텍스처가 돋보이며, 라운드 라인으로 볼륨감과 부드러운 광채를 동시에 전합니다. 다양한 스타일에 세련된 포인트를 더하며, 단독 착용이나 레이어드 스타일링 모두에 어울립니다.",
+              "summaryEn": "Distinctive three-dimensional straight texture and round lines deliver both volume and soft brilliance. Adds a refined accent to various styles, suitable for solo wear or layered styling."
+            },
+            {
+              "no": 124,
+              "displayNo": "124",
+              "sourceName": "14k,18k 스트링 랩 다이아몬드 5부 모아링 펜던트",
+              "englishName": "14K, 18K String (Lab-Grown Diamond) (0.5 Carat) Moiring Pendant",
+              "folderName": "124_14K_18K_String_Lab_Grown_Diamond_5pt_Moiring_Pendant",
+              "imageDirectory": "images/collections/the_line/string/124_14K_18K_String_Lab_Grown_Diamond_5pt_Moiring_Pendant.jpg",
+              "summaryKo": "입체적인 일자 텍스처가 돋보이며, 라운드 라인으로 볼륨감과 부드러운 광채를 동시에 전합니다. 다양한 스타일에 세련된 포인트를 더하며, 단독 착용이나 레이어드 스타일링 모두에 어울립니다.",
+              "summaryEn": "Distinctive three-dimensional straight texture and round lines deliver both volume and soft brilliance. Adds a refined accent to various styles, suitable for solo wear or layered styling."
+            },
+            {
+              "no": 125,
+              "displayNo": "125",
+              "sourceName": "14k,18k 스트링 랩 다이아몬드 5부 링귀걸이",
+              "englishName": "14K, 18K String (Lab-Grown Diamond) (0.5 Carat) Hoop Earrings",
+              "folderName": "125_14K_18K_String_Lab_Grown_Diamond_5pt_Hoop_Earrings",
+              "imageDirectory": "images/collections/the_line/string/125_14K_18K_String_Lab_Grown_Diamond_5pt_Hoop_Earrings.jpg",
+              "summaryKo": "입체적인 일자 텍스처가 돋보이며, 라운드 라인으로 볼륨감과 부드러운 광채를 동시에 전합니다. 다양한 스타일에 세련된 포인트를 더하며, 단독 착용이나 레이어드 스타일링 모두에 어울립니다.",
+              "summaryEn": "Distinctive three-dimensional straight texture and round lines deliver both volume and soft brilliance. Adds a refined accent to various styles, suitable for solo wear or layered styling."
+            },
+            {
+              "no": 126,
+              "displayNo": "126",
+              "sourceName": "14k,18k 스트링 밴드 반지",
+              "englishName": "14K, 18K String Band Ring",
+              "folderName": "126_14K_18K_String_Band_Ring",
+              "imageDirectory": "images/collections/the_line/string/126_14K_18K_String_Band_Ring.jpg",
+              "summaryKo": "입체적인 일자 텍스처가 돋보이며, 라운드 라인으로 볼륨감과 부드러운 광채를 동시에 전합니다. 다양한 스타일에 세련된 포인트를 더하며, 단독 착용이나 레이어드 스타일링 모두에 어울립니다.",
+              "summaryEn": "Distinctive three-dimensional straight texture and round lines deliver both volume and soft brilliance. Adds a refined accent to various styles, suitable for solo wear or layered styling."
+            },
+            {
+              "no": 127,
+              "displayNo": "127",
+              "sourceName": "루체 락 체인 팔찌(랩 다이아몬드)",
+              "englishName": "Luche Lock Chain Bracelet (Lab-Grown Diamond)",
+              "folderName": "127_DSB1083",
+              "imageDirectory": "images/collections/the_line/string/127_DSB1083.jpg",
+              "summaryKo": "찰랑이는 루체 체인 중앙에 락 잠금장식을 배치한 라인입니다.\n잠금장식에는 랩그로운 다이아몬드를 세팅해 기능적인 요소를 디자인 포인트로 완성했습니다.\n옐로우골드와 내추럴화이트골드의 콤비 컬러로 구성됩니다.",
+              "summaryEn": "A line featuring a lock clasp in the center of a swaying Luche chain.\nLab-grown diamonds are set in the clasp, turning a functional element into a design point.\nIt consists of a combination of yellow gold and natural white gold."
+            },
+            {
+              "no": 128,
+              "displayNo": "128",
+              "sourceName": "루체 락 체인 목걸이(랩 다이아몬드)",
+              "englishName": "Luche Lock Chain Necklace (Lab-Grown Diamond)",
+              "folderName": "128_Luche_Lock_Chain_Necklace_Lab_Grown_Diamond",
+              "imageDirectory": "images/collections/the_line/string/128_Luche_Lock_Chain_Necklace_Lab_Grown_Diamond.jpg",
+              "summaryKo": "찰랑이는 루체 체인 중앙에 락 잠금장식을 배치한 라인입니다.\n잠금장식에는 랩그로운 다이아몬드를 세팅해 기능적인 요소를 디자인 포인트로 완성했습니다.\n옐로우골드와 내추럴화이트골드의 콤비 컬러로 구성됩니다.",
+              "summaryEn": "A line featuring a lock clasp in the center of a swaying Luche chain.\nLab-grown diamonds are set in the clasp, turning a functional element into a design point.\nIt consists of a combination of yellow gold and natural white gold."
+            }
+          ]
+        },
+        {
+          "id": "pleats",
+          "name": "PLEATS",
+          "sourceName": "플리츠",
+          "description": "Flowing lines",
+          "productCount": 5,
+          "products": [
+            {
+              "no": 90,
+              "displayNo": "90",
+              "sourceName": "14k,18k 플리츠 돔 할로우 반지",
+              "englishName": "14K, 18K Pleats Dome Hollow Ring",
+              "folderName": "90_14K_18K_Pleats_Dome_Hollow_Ring",
+              "imageDirectory": "images/collections/the_line/pleats/90_14K_18K_Pleats_Dome_Hollow_Ring.jpg",
+              "summaryKo": "플리츠 결 라인이 볼 표면을 따라 섬세하게 이어지며 입체적인 실루엣을 완성합니다. 도톰한 볼 형태가 클래식하고 세련된 무드를 연출하고, 랩 그로운 다이아몬드 포인트가 움직임에 따라 은은한 반짝임을 더합니다.",
+              "summaryEn": "Pleated lines flow delicately along the spherical surface to create a three-dimensional silhouette. The voluminous ball form evokes a classic, refined mood, while lab-grown diamond accents add subtle sparkle with every movement."
+            },
+            {
+              "no": 91,
+              "displayNo": "91",
+              "sourceName": "14k,18k 플리츠 볼 랩 다이아몬드 링귀걸이(2type)",
+              "englishName": "14K, 18K Pleats Ball (Lab-Grown Diamond) Hoop Earrings (2 Types)",
+              "folderName": "91_14K_18K_Pleats_Ball_Lab_Grown_Diamond_Hoop_Earrings_2_Type",
+              "imageDirectory": "images/collections/the_line/pleats/91_14K_18K_Pleats_Ball_Lab_Grown_Diamond_Hoop_Earrings_2_Type.jpg",
+              "summaryKo": "플리츠 결 라인이 볼 표면을 따라 섬세하게 이어지며 입체적인 실루엣을 완성합니다. 도톰한 볼 형태가 클래식하고 세련된 무드를 연출하고, 랩 그로운 다이아몬드 포인트가 움직임에 따라 은은한 반짝임을 더합니다.",
+              "summaryEn": "Pleated lines flow delicately along the spherical surface to create a three-dimensional silhouette. The voluminous ball form evokes a classic, refined mood, while lab-grown diamond accents add subtle sparkle with every movement."
+            },
+            {
+              "no": 92,
+              "displayNo": "92",
+              "sourceName": "14k,18k 플리츠 볼 랩 다이아몬드 목걸이(2type)",
+              "englishName": "14K, 18K Pleats Ball (Lab-Grown Diamond) Necklace (2 Types)",
+              "folderName": "92_14K_18K_Pleats_Ball_Lab_Grown_Diamond_Necklace_2_Type",
+              "imageDirectory": "images/collections/the_line/pleats/92_14K_18K_Pleats_Ball_Lab_Grown_Diamond_Necklace_2_Type.jpg",
+              "summaryKo": "플리츠 결 라인이 볼 표면을 따라 섬세하게 이어지며 입체적인 실루엣을 완성합니다. 도톰한 볼 형태가 클래식하고 세련된 무드를 연출하고, 랩 그로운 다이아몬드 포인트가 움직임에 따라 은은한 반짝임을 더합니다.",
+              "summaryEn": "Pleated lines flow delicately along the spherical surface to create a three-dimensional silhouette. The voluminous ball form evokes a classic, refined mood, while lab-grown diamond accents add subtle sparkle with every movement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arc",
+      "name": "Arc",
+      "description": "A single curve of light, carrying the meaning of protection, fortune, and forward movement. Embodying Dorocy’s signature symbol.",
+      "productCount": 12,
+      "lines": [
+        {
+          "id": "arc",
+          "name": "Arc",
+          "sourceName": "아크",
+          "description": "A Continuous Flow of Light",
+          "productCount": 12,
+          "products": [
+            {
+              "no": 11,
+              "displayNo": "11",
+              "sourceName": "14k,18k 아크 랩 다이아몬드 1캐럿 말굽 반지",
+              "englishName": "14K, 18K Arc (Lab-Grown Diamond) 1 Carat Horseshoe Ring",
+              "folderName": "11_14K_18K_Arc_Lab_Grown_Diamond_1_Carat_Horseshoe_Ring",
+              "imageDirectory": "images/collections/arc/arc/11_14K_18K_Arc_Lab_Grown_Diamond_1_Carat_Horseshoe_Ring.jpg",
+              "summaryKo": "말굽의 U자 곡선을 조형적으로 재해석한 OPEN ARC 모티브가 부드럽게 이어지며 열린 구조 특유의 세련된 미감을 완성합니다. 프린세스 컷 랩 그로운 다이아몬드가 선명한 윤곽과 강렬한 광채를 강조하며, U자형 말굽은 재물과 기회, 행운을 받아들여 머금는 그릇의 의미를 담고 있습니다.",
+              "summaryEn": "The OPEN ARC motif sculpturally reinterprets the horseshoe’s U-curve, flowing smoothly to complete a refined aesthetic unique to its open structure. A princess-cut lab-grown diamond emphasizes sharp outlines and intense brilliance, while the U-shape symbolizes a vessel that receives and holds wealth, opportunity, and good fortune."
+            },
+            {
+              "no": 12,
+              "displayNo": "12",
+              "sourceName": "14k,18k 아크 랩 다이아몬드 말굽 반지(2type)",
+              "englishName": "14K, 18K Arc (Lab-Grown Diamond) Horseshoe Ring (2 Types)",
+              "folderName": "12_14K_18K_Arc_Lab_Grown_Diamond_Horseshoe_Ring_2_Type",
+              "imageDirectory": "images/collections/arc/arc/12_14K_18K_Arc_Lab_Grown_Diamond_Horseshoe_Ring_2_Type.jpg",
+              "summaryKo": "말굽의 U자 곡선을 조형적으로 재해석한 OPEN ARC 모티브가 부드럽게 이어지며 열린 구조 특유의 세련된 미감을 완성합니다. 프린세스 컷 랩 그로운 다이아몬드가 선명한 윤곽과 강렬한 광채를 강조하며, U자형 말굽은 재물과 기회, 행운을 받아들여 머금는 그릇의 의미를 담고 있습니다.",
+              "summaryEn": "The OPEN ARC motif sculpturally reinterprets the horseshoe’s U-curve, flowing smoothly to complete a refined aesthetic unique to its open structure. A princess-cut lab-grown diamond emphasizes sharp outlines and intense brilliance, while the U-shape symbolizes a vessel that receives and holds wealth, opportunity, and good fortune."
+            },
+            {
+              "no": 13,
+              "displayNo": "13",
+              "sourceName": "14k,18k 아크 랩 다이아몬드 1캐럿 말굽 펜던트",
+              "englishName": "14K, 18K Arc (Lab-Grown Diamond) 1 Carat Horseshoe Pendant",
+              "folderName": "13_14K_18K_Arc_Lab_Grown_Diamond_1_Carat_Horseshoe_Pendant",
+              "imageDirectory": "images/collections/arc/arc/13_14K_18K_Arc_Lab_Grown_Diamond_1_Carat_Horseshoe_Pendant.jpg",
+              "summaryKo": "말굽의 U자 곡선을 조형적으로 재해석한 OPEN ARC 모티브가 부드럽게 이어지며 열린 구조 특유의 세련된 미감을 완성합니다. 프린세스 컷 랩 그로운 다이아몬드가 선명한 윤곽과 강렬한 광채를 강조하며, U자형 말굽은 재물과 기회, 행운을 받아들여 머금는 그릇의 의미를 담고 있습니다.",
+              "summaryEn": "The OPEN ARC motif sculpturally reinterprets the horseshoe’s U-curve, flowing smoothly to complete a refined aesthetic unique to its open structure. A princess-cut lab-grown diamond emphasizes sharp outlines and intense brilliance, while the U-shape symbolizes a vessel that receives and holds wealth, opportunity, and good fortune."
+            },
+            {
+              "no": 14,
+              "displayNo": "14",
+              "sourceName": "14k,18k 가디언호스 랩 다이아몬드 참 펜던트",
+              "englishName": "14K, 18K Guardian Horse (Lab-Grown Diamond) Charm Pendant",
+              "folderName": "14_14K_18K_Guardian_Horse_Lab_Grown_Diamond_Charm_Pendant",
+              "imageDirectory": "images/collections/arc/arc/14_14K_18K_Guardian_Horse_Lab_Grown_Diamond_Charm_Pendant.jpg",
+              "summaryKo": "힘 있게 솟구치는 말의 실루엣을 유려하게 담아낸 디자인입니다. 바디 전체에 세팅된 랩 다이아몬드가 작은 움직임에도 화사하게 반짝이며, 입체적인 곡선과 부드러운 윤곽이 어우러져 세련되고 럭셔리한 분위기를 표현합니다.",
+              "summaryEn": "A design that elegantly captures the silhouette of a powerfully soaring horse. Lab-grown diamonds set across the entire body sparkle brightly with the slightest movement, while three-dimensional curves and soft contours express a refined, luxurious mood."
+            },
+            {
+              "no": 15,
+              "displayNo": "15",
+              "sourceName": "14k,18k 가디언호스 랩 다이아몬드 코인 참 펜던트",
+              "englishName": "14K, 18K Guardian Horse (Lab-Grown Diamond) Coin Charm Pendant",
+              "folderName": "15_14K_18K_Guardian_Horse_Lab_Grown_Diamond_Coin_Charm_Pendant",
+              "imageDirectory": "images/collections/arc/arc/15_14K_18K_Guardian_Horse_Lab_Grown_Diamond_Coin_Charm_Pendant.jpg",
+              "summaryKo": "힘 있게 솟구치는 말의 실루엣을 유려하게 담아낸 디자인입니다. 바디 전체에 세팅된 랩 다이아몬드가 작은 움직임에도 화사하게 반짝이며, 입체적인 곡선과 부드러운 윤곽이 어우러져 세련되고 럭셔리한 분위기를 표현합니다.",
+              "summaryEn": "A design that elegantly captures the silhouette of a powerfully soaring horse. Lab-grown diamonds set across the entire body sparkle brightly with the slightest movement, while three-dimensional curves and soft contours express a refined, luxurious mood."
+            },
+            {
+              "no": 16,
+              "displayNo": "16",
+              "sourceName": "14k,18k 아크 랩 다이아몬드 1캐럿 말굽 링귀걸이",
+              "englishName": "14K, 18K Arc (Lab-Grown Diamond) 1 Carat Horseshoe Hoop Earrings",
+              "folderName": "16_14K_18K_Arc_Lab_Grown_Diamond_1_Carat_Horseshoe_Hoop_Earrings",
+              "imageDirectory": "images/collections/arc/arc/16_14K_18K_Arc_Lab_Grown_Diamond_1_Carat_Horseshoe_Hoop_Earrings.jpg",
+              "summaryKo": "말굽의 U자 곡선을 조형적으로 재해석한 OPEN ARC 모티브가 부드럽게 이어지며 열린 구조 특유의 세련된 미감을 완성합니다. 프린세스 컷 랩 그로운 다이아몬드가 선명한 윤곽과 강렬한 광채를 강조하며, U자형 말굽은 재물과 기회, 행운을 받아들여 머금는 그릇의 의미를 담고 있습니다.",
+              "summaryEn": "The OPEN ARC motif sculpturally reinterprets the horseshoe’s U-curve, flowing smoothly to complete a refined aesthetic unique to its open structure. A princess-cut lab-grown diamond emphasizes sharp outlines and intense brilliance, while the U-shape symbolizes a vessel that receives and holds wealth, opportunity, and good fortune."
+            },
+            {
+              "no": 17,
+              "displayNo": "17",
+              "sourceName": "가디언호스 오벌 코인 펜던트(랩 다이아몬드)",
+              "englishName": "Guardian Horse Oval Coin Pendant (Lab-Grown Diamond)",
+              "folderName": "17_Arc_Line_Coin_Pendant_Horse_Motif_Detail_Reference_Image",
+              "imageDirectory": "images/collections/arc/arc/17_Arc_Line_Coin_Pendant_Horse_Motif_Detail_Reference_Image.jpg",
+              "summaryKo": "말의 힘 있는 에너지와 행운을 상징하는 말굽의 의미를 코인에 담은 제품입니다.\n코인 표면에는 금속 고유의 질감을 살리고, 모티브가 지닌 의미를 세부 디테일로 표현했습니다.\n코인 참 펜던트와 체인 제품으로 구성해 단독 또는 함께 연출할 수 있습니다.",
+              "summaryEn": "This product embodies the powerful energy of a horse and the luck-symbolizing horseshoe into a coin.\nThe surface of the coin highlights the unique texture of the metal, expressing the motif's meaning through intricate details.\nConsisting of a coin charm pendant and chain products, it can be styled alone or layered together."
+            },
+            {
+              "no": 18,
+              "displayNo": "18",
+              "sourceName": "가디언호스 라운드 코인 펜던트(랩 다이아몬드)",
+              "englishName": "Guardian Horse Round Coin Pendant (Lab-Grown Diamond)",
+              "folderName": "18_Arc_Line_Coin_Pendant_Detail_Detail_Reference_Image",
+              "imageDirectory": "images/collections/arc/arc/18_Arc_Line_Coin_Pendant_Detail_Detail_Reference_Image.jpg",
+              "summaryEn": "This product embodies the powerful energy of a horse and the luck-symbolizing horseshoe into a coin.\nThe surface of the coin highlights the unique texture of the metal, expressing the motif's meaning through intricate details.\nConsisting of a coin charm pendant and chain products, it can be styled alone or layered together.",
+              "summaryKo": "말의 힘 있는 에너지와 행운을 상징하는 말굽의 의미를 코인에 담은 제품입니다.\n코인 표면에는 금속 고유의 질감을 살리고, 모티브가 지닌 의미를 세부 디테일로 표현했습니다.\n코인 참 펜던트와 체인 제품으로 구성해 단독 또는 함께 연출할 수 있습니다."
+            },
+            {
+              "no": 19,
+              "displayNo": "19",
+              "sourceName": "아크 체인 팔찌(랩 다이아몬드)",
+              "englishName": "Arc Chain Bracelet (Lab-Grown Diamond)",
+              "folderName": "19_Arc_Line_Chain_Bracelet_Detail_Detail_Reference_Image",
+              "imageDirectory": "images/collections/arc/arc/19_Arc_Line_Chain_Bracelet_Detail_Detail_Reference_Image.jpg",
+              "summaryKo": "말의 힘 있는 에너지와 행운을 상징하는 말굽의 의미를 코인에 담은 제품입니다.\n코인 표면에는 금속 고유의 질감을 살리고, 모티브가 지닌 의미를 세부 디테일로 표현했습니다.\n코인 참 펜던트와 체인 제품으로 구성해 단독 또는 함께 연출할 수 있습니다.",
+              "summaryEn": "This product embodies the powerful energy of a horse and the luck-symbolizing horseshoe into a coin.\nThe surface of the coin highlights the unique texture of the metal, expressing the motif's meaning through intricate details.\nConsisting of a coin charm pendant and chain products, it can be styled alone or layered together."
+            },
+            {
+              "no": 20,
+              "displayNo": "20",
+              "sourceName": "아크 체인 목걸이(랩 다이아몬드)",
+              "englishName": "Arc Chain Necklace (Lab-Grown Diamond)",
+              "folderName": "20_Arc_Line_Chain_Necklace_Detail_Detail_Reference_Image",
+              "imageDirectory": "images/collections/arc/arc/20_Arc_Line_Chain_Necklace_Detail_Detail_Reference_Image.jpg",
+              "summaryKo": "말의 힘 있는 에너지와 행운을 상징하는 말굽의 의미를 코인에 담은 제품입니다.\n코인 표면에는 금속 고유의 질감을 살리고, 모티브가 지닌 의미를 세부 디테일로 표현했습니다.\n코인 참 펜던트와 체인 제품으로 구성해 단독 또는 함께 연출할 수 있습니다.",
+              "summaryEn": "This product embodies the powerful energy of a horse and the luck-symbolizing horseshoe into a coin.\nThe surface of the coin highlights the unique texture of the metal, expressing the motif's meaning through intricate details.\nConsisting of a coin charm pendant and chain products, it can be styled alone or layered together."
+            },
+            {
+              "no": 94,
+              "displayNo": "94",
+              "sourceName": "가디언호스 오벌 코인 체인 목걸이",
+              "englishName": "Guardian Horse Oval Coin Chain Necklace",
+              "folderName": "94_Arc_Line_Horseshoe_Charm_Necklace_Chain_Type_Detail_Reference_Image",
+              "imageDirectory": "images/collections/arc/arc/94_Arc_Line_Horseshoe_Charm_Necklace_Chain_Type_Detail_Reference_Image.jpg",
+              "summaryEn": "This product embodies the powerful energy of a horse and the luck-symbolizing horseshoe into a coin.\nThe surface of the coin highlights the unique texture of the metal, expressing the motif's meaning through intricate details.\nConsisting of a coin charm pendant and chain products, it can be styled alone or layered together.",
+              "summaryKo": "말의 힘 있는 에너지와 행운을 상징하는 말굽의 의미를 코인에 담은 제품입니다.\n코인 표면에는 금속 고유의 질감을 살리고, 모티브가 지닌 의미를 세부 디테일로 표현했습니다.\n코인 참 펜던트와 체인 제품으로 구성해 단독 또는 함께 연출할 수 있습니다."
+            },
+            {
+              "no": 95,
+              "displayNo": "95",
+              "sourceName": "아크 말굽 체인 목걸이",
+              "englishName": "Arc Horseshoe Chain Necklace",
+              "folderName": "95_Arc_Line_Horseshoe_Chain_Necklace_Detail_Reference_Image",
+              "imageDirectory": "images/collections/arc/arc/95_Arc_Line_Horseshoe_Chain_Necklace_Detail_Reference_Image.jpg",
+              "summaryKo": "말의 힘 있는 에너지와 행운을 상징하는 말굽의 의미를 코인에 담은 제품입니다.\n코인 표면에는 금속 고유의 질감을 살리고, 모티브가 지닌 의미를 세부 디테일로 표현했습니다.\n코인 참 펜던트와 체인 제품으로 구성해 단독 또는 함께 연출할 수 있습니다.",
+              "summaryEn": "This product embodies the powerful energy of a horse and the luck-symbolizing horseshoe into a coin.\nThe surface of the coin highlights the unique texture of the metal, expressing the motif's meaning through intricate details.\nConsisting of a coin charm pendant and chain products, it can be styled alone or layered together."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "relief",
+      "name": "Relief",
+      "description": "Light rests upon layers of volume, like paint built up over time.\nSculptural thickness and form are shaped into jewelry.",
+      "productCount": 11,
+      "lines": [
+        {
+          "id": "impasto",
+          "name": "Impasto",
+          "sourceName": "임파스토",
+          "description": "Layered Light",
+          "productCount": 11,
+          "products": [
+            {
+              "no": 49,
+              "displayNo": "49",
+              "sourceName": "14k,18k 임파스토 밴드 for Women",
+              "englishName": "14K, 18K Impasto Band for Women",
+              "folderName": "49_14K_18K_Impasto_Band_for_Women",
+              "imageDirectory": "images/collections/relief/impasto/49_14K_18K_Impasto_Band_for_Women.jpg",
+              "summaryKo": "고흐의 〈별이 빛나는 밤〉 속 거친 붓 터치에서 영감을 받아 임파스토 기법의 두텁고 강렬한 질감을 금속 표면으로 재해석했습니다. 율동감 있는 붓 터치를 전체에 패턴화해 사랑과 밤의 깊이를 조형적으로 풀어냈으며, 빛에 따라 섬세하게 반짝이는 입체적인 표면은 시간이 흐를수록 쌓여가는 두 사람의 이야기를 담아 긴 여운으로 남습니다.",
+              "summaryEn": "Inspired by the rough brushstrokes in Van Gogh’s The Starry Night, this design reinterprets the thick, intense texture of the impasto technique on metal. Rhythmic brushstroke patterns sculpturally express the depth of love and night, while a three-dimensional surface that sparkles delicately with the light holds the story of two people building over time."
+            },
+            {
+              "no": 50,
+              "displayNo": "50",
+              "sourceName": "14k,18k 임파스토 레이스 밴드(랩 다이아몬드) for Women",
+              "englishName": "14K, 18K Impasto Lace Band (Lab-Grown Diamond) for Women",
+              "folderName": "50_14K_18K_Impasto_Lace_Band_Lab_Grown_Diamond_for_Women",
+              "imageDirectory": "images/collections/relief/impasto/50_14K_18K_Impasto_Lace_Band_Lab_Grown_Diamond_for_Women.jpg",
+              "summaryKo": "정교하게 이어진 임파스토 패턴 위로 레이스처럼 세팅된 랩 다이아몬드가 리듬감 있게 빛납니다. 빛의 각도에 따라 질감과 스톤이 교차하며 드러나는 입체감은 클래식하면서도 정제된 인상을 완성하며, 서로 다른 결이 하나의 리듬으로 이어지듯 두 사람의 약속을 영원한 패턴으로 새긴 디자인입니다.",
+              "summaryEn": "Lab-grown diamonds set like lace over a finely connected impasto pattern shine with rhythm. Three-dimensionality revealed as texture and stones intersect with the angle of light completes a classic yet refined impression—a design that inscribes two people’s promise as an eternal pattern, as if different grains flow into one rhythm."
+            },
+            {
+              "no": 51,
+              "displayNo": "51",
+              "sourceName": "임파스토 하프 테니스 체인 팔찌(랩 다이아몬드)",
+              "englishName": "Impasto Half Tennis Chain Bracelet (Lab-Grown Diamond)",
+              "folderName": "51_Impasto_Line_Tennis_Half_and_Half_Bracelet_1",
+              "imageDirectory": "images/collections/relief/impasto/51_Impasto_Line_Tennis_Half_and_Half_Bracelet_1.jpg",
+              "summaryKo": "고흐의 붓 터치에서 영감을 받은 임파스토 라인입니다.\n금속 표면의 입체적인 질감으로 임파스토 기법의 풍부한 표정을 표현했습니다.\n각 유닛이 이어지는 체인 구조와 별 모티브 잠금장식으로 디테일을 더했습니다.",
+              "summaryEn": "The Impasto line is inspired by the brushstrokes of Van Gogh.\nIt expresses the rich expression of the impasto technique through the three-dimensional texture of the metal surface.\nDetails are added with a chain structure where each unit is connected and a star motif clasp."
+            },
+            {
+              "no": 512,
+              "displayNo": "51",
+              "sourceName": "임파스토 체인 팔찌(랩 다이아몬드)(3type)",
+              "englishName": "Impasto Half Tennis Chain Bracelet (Lab-Grown Diamond)",
+              "folderName": "512_Impasto_Line_Tennis_Half_and_Half_Bracelet_2",
+              "imageDirectory": "images/collections/relief/impasto/512_Impasto_Line_Tennis_Half_and_Half_Bracelet_2.jpg",
+              "summaryKo": "고흐의 붓 터치에서 영감을 받은 임파스토 라인입니다.\n금속 표면의 입체적인 질감으로 임파스토 기법의 풍부한 표정을 표현했습니다.\n각 유닛이 이어지는 체인 구조와 별 모티브 잠금장식으로 디테일을 더했습니다.",
+              "summaryEn": "The Impasto line is inspired by the brushstrokes of Van Gogh.\nIt expresses the rich expression of the impasto technique through the three-dimensional texture of the metal surface.\nDetails are added with a chain structure where each unit is connected and a star motif clasp."
+            },
+            {
+              "no": 101,
+              "displayNo": "101",
+              "sourceName": "임파스토 체인 팔찌(랩 다이아몬드)(3type)",
+              "englishName": "Impasto Chain Bracelet (Lab-Grown Diamond) (3 Types)",
+              "folderName": "101_Impasto_Line_Bracelet_Gold_Detail_Reference_Image",
+              "imageDirectory": "images/collections/relief/impasto/101_Impasto_Line_Bracelet_Gold_Detail_Reference_Image.jpg",
+              "summaryKo": "고흐의 붓 터치에서 영감을 받은 임파스토 라인입니다.\n금속 표면의 입체적인 질감으로 임파스토 기법의 풍부한 표정을 표현했습니다.\n각 유닛이 이어지는 체인 구조와 별 모티브 잠금장식으로 디테일을 더했습니다.",
+              "summaryEn": "The Impasto line is inspired by the brushstrokes of Van Gogh.\nIt expresses the rich expression of the impasto technique through the three-dimensional texture of the metal surface.\nDetails are added with a chain structure where each unit is connected and a star motif clasp."
+            },
+            {
+              "no": 137,
+              "displayNo": "137",
+              "sourceName": "14k,18k 임파스토 레이스 밴드(랩 다이아몬드) for Men",
+              "englishName": "14K, 18K Impasto Lace Band (Lab-Grown Diamond) for Men",
+              "folderName": "137_14K_18K_Impasto_Lace_Band_Lab_Grown_Diamond_for_Men",
+              "imageDirectory": "images/collections/relief/impasto/137_14K_18K_Impasto_Lace_Band_Lab_Grown_Diamond_for_Men.jpg",
+              "summaryKo": "정교하게 이어진 임파스토 패턴 위로 레이스처럼 세팅된 랩 다이아몬드가 리듬감 있게 빛납니다. 빛의 각도에 따라 질감과 스톤이 교차하며 드러나는 입체감은 클래식하면서도 정제된 인상을 완성하며, 서로 다른 결이 하나의 리듬으로 이어지듯 두 사람의 약속을 영원한 패턴으로 새긴 디자인입니다.",
+              "summaryEn": "Lab-grown diamonds set like lace over a finely connected impasto pattern shine with rhythm. Three-dimensionality revealed as texture and stones intersect with the angle of light completes a classic yet refined impression—a design that inscribes two people’s promise as an eternal pattern, as if different grains flow into one rhythm."
+            },
+            {
+              "no": 138,
+              "displayNo": "138",
+              "sourceName": "14k,18k 임파스토 밴드 for Men",
+              "englishName": "14K, 18K Impasto Band for Men",
+              "folderName": "138_14K_18K_Impasto_Band_for_Men",
+              "imageDirectory": "images/collections/relief/impasto/138_14K_18K_Impasto_Band_for_Men.jpg",
+              "summaryKo": "고흐의 〈별이 빛나는 밤〉 속 거친 붓 터치에서 영감을 받아 임파스토 기법의 두텁고 강렬한 질감을 금속 표면으로 재해석했습니다. 율동감 있는 붓 터치를 전체에 패턴화해 사랑과 밤의 깊이를 조형적으로 풀어냈으며, 빛에 따라 섬세하게 반짝이는 입체적인 표면은 시간이 흐를수록 쌓여가는 두 사람의 이야기를 담아 긴 여운으로 남습니다.",
+              "summaryEn": "Inspired by the rough brushstrokes in Van Gogh’s The Starry Night, this design reinterprets the thick, intense texture of the impasto technique on metal. Rhythmic brushstroke patterns sculpturally express the depth of love and night, while a three-dimensional surface that sparkles delicately with the light holds the story of two people building over time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sunlit",
+      "name": "Sunlit",
+      "description": "Light scatters into delicate fragments across metal and stone.\nThrough texture and reflection, each piece reveals its own character.",
+      "productCount": 8,
+      "lines": [
+        {
+          "id": "planet",
+          "name": "PLANET",
+          "sourceName": "플래닛",
+          "description": "An arrangement of tiny points of light",
+          "productCount": 8,
+          "products": [
+            {
+              "no": 55,
+              "displayNo": "55",
+              "sourceName": "플래닛 팬시컷 랩 다이아몬드 펜던트(2type)",
+              "englishName": "Planet Fancy-Cut Lab-Grown Diamond Pendant (2 Types)",
+              "folderName": "55_Planet_Line_Polished_Pendant_Detail_Reference_Image_P",
+              "imageDirectory": "images/collections/sunlit/planet/55_Planet_Line_Polished_Pendant_Detail_Reference_Image_P.jpg",
+              "summaryKo": "도로시만의 입체적인 금속 질감과 팬시컷 랩그로운 다이아몬드를 조합한 제품입니다.\n볼륨감 있는 곡면 위에 서로 다른 형태의 팬시컷을 포인트로 배치해 각도에 따라 다른 빛을 보여줍니다.\n플레인과 텍스처 두 가지 표면으로 전개하며, 펜던트·링귀걸이·반지·뱅글 팔찌로 구성됩니다.",
+              "summaryEn": "This product combines Dorocy's signature three-dimensional metallic texture with fancy-cut lab-grown diamonds.\nBy placing different forms of fancy cuts as accents on a voluminous curved surface, it reveals different lights depending on the angle.\nAvailable in two surface finishes—plain and textured—it consists of a pendant, hoop earrings, ring, and bangle bracelet."
+            },
+            {
+              "no": 56,
+              "displayNo": "56",
+              "sourceName": "플래닛 팬시컷 랩 다이아몬드 링귀걸이(2type)",
+              "englishName": "Planet Fancy-Cut Lab-Grown Diamond Hoop Earrings (2 Types)",
+              "folderName": "56_Planet_Line_Polished_Hoop_Earrings_Detail_Reference_Image_E",
+              "imageDirectory": "images/collections/sunlit/planet/56_Planet_Line_Polished_Hoop_Earrings_Detail_Reference_Image_E.jpg",
+              "summaryKo": "도로시만의 입체적인 금속 질감과 팬시컷 랩그로운 다이아몬드를 조합한 제품입니다.\n볼륨감 있는 곡면 위에 서로 다른 형태의 팬시컷을 포인트로 배치해 각도에 따라 다른 빛을 보여줍니다.\n플레인과 텍스처 두 가지 표면으로 전개하며, 펜던트·링귀걸이·반지·뱅글 팔찌로 구성됩니다.",
+              "summaryEn": "This product combines Dorocy's signature three-dimensional metallic texture with fancy-cut lab-grown diamonds.\nBy placing different forms of fancy cuts as accents on a voluminous curved surface, it reveals different lights depending on the angle.\nAvailable in two surface finishes—plain and textured—it consists of a pendant, hoop earrings, ring, and bangle bracelet."
+            },
+            {
+              "no": 57,
+              "displayNo": "57",
+              "sourceName": "플래닛 팬시컷 랩 다이아몬드 반지(2type)",
+              "englishName": "Planet Fancy-Cut Lab-Grown Diamond Ring (2 Types)",
+              "folderName": "57_Planet_Line_Polished_Ring_Detail_Reference_Image_R",
+              "imageDirectory": "images/collections/sunlit/planet/57_Planet_Line_Polished_Ring_Detail_Reference_Image_R.jpg",
+              "summaryKo": "도로시만의 입체적인 금속 질감과 팬시컷 랩그로운 다이아몬드를 조합한 제품입니다.\n볼륨감 있는 곡면 위에 서로 다른 형태의 팬시컷을 포인트로 배치해 각도에 따라 다른 빛을 보여줍니다.\n플레인과 텍스처 두 가지 표면으로 전개하며, 펜던트·링귀걸이·반지·뱅글 팔찌로 구성됩니다.",
+              "summaryEn": "This product combines Dorocy's signature three-dimensional metallic texture with fancy-cut lab-grown diamonds.\nBy placing different forms of fancy cuts as accents on a voluminous curved surface, it reveals different lights depending on the angle.\nAvailable in two surface finishes—plain and textured—it consists of a pendant, hoop earrings, ring, and bangle bracelet."
+            },
+            {
+              "no": 58,
+              "displayNo": "58",
+              "sourceName": "플래닛 팬시컷 랩 다이아몬드 뱅글 팔찌(2type)",
+              "englishName": "Planet Fancy-Cut Lab-Grown Diamond Bangle Bracelet (2 Types)",
+              "folderName": "58_Planet_Line_Polished_Bangle_Bracelet_Detail_Reference_Image_B",
+              "imageDirectory": "images/collections/sunlit/planet/58_Planet_Line_Polished_Bangle_Bracelet_Detail_Reference_Image_B.jpg",
+              "summaryKo": "도로시만의 입체적인 금속 질감과 팬시컷 랩그로운 다이아몬드를 조합한 제품입니다.\n볼륨감 있는 곡면 위에 서로 다른 형태의 팬시컷을 포인트로 배치해 각도에 따라 다른 빛을 보여줍니다.\n플레인과 텍스처 두 가지 표면으로 전개하며, 펜던트·링귀걸이·반지·뱅글 팔찌로 구성됩니다.",
+              "summaryEn": "This product combines Dorocy's signature three-dimensional metallic texture with fancy-cut lab-grown diamonds.\nBy placing different forms of fancy cuts as accents on a voluminous curved surface, it reveals different lights depending on the angle.\nAvailable in two surface finishes—plain and textured—it consists of a pendant, hoop earrings, ring, and bangle bracelet."
+            },
+            {
+              "no": 59,
+              "displayNo": "59",
+              "sourceName": "플래닛 팬시컷 랩 다이아몬드 펜던트(2type)",
+              "englishName": "Planet Fancy-Cut Lab-Grown Diamond Pendant (2 Types)",
+              "folderName": "59_Planet_Line_Matte_Pendant_Detail_Reference_Image_P",
+              "imageDirectory": "images/collections/sunlit/planet/59_Planet_Line_Matte_Pendant_Detail_Reference_Image_P.jpg",
+              "summaryKo": "도로시만의 입체적인 금속 질감과 팬시컷 랩그로운 다이아몬드를 조합한 제품입니다.\n볼륨감 있는 곡면 위에 서로 다른 형태의 팬시컷을 포인트로 배치해 각도에 따라 다른 빛을 보여줍니다.\n플레인과 텍스처 두 가지 표면으로 전개하며, 펜던트·링귀걸이·반지·뱅글 팔찌로 구성됩니다.",
+              "summaryEn": "This product combines Dorocy's signature three-dimensional metallic texture with fancy-cut lab-grown diamonds.\nBy placing different forms of fancy cuts as accents on a voluminous curved surface, it reveals different lights depending on the angle.\nAvailable in two surface finishes—plain and textured—it consists of a pendant, hoop earrings, ring, and bangle bracelet."
+            },
+            {
+              "no": 60,
+              "displayNo": "60",
+              "sourceName": "플래닛 팬시컷 랩 다이아몬드 링귀걸이(2type)",
+              "englishName": "Planet Fancy-Cut Lab-Grown Diamond Hoop Earrings (2 Types)",
+              "folderName": "60_Planet_Line_Matte_Hoop_Earrings_Detail_Reference_Image_E",
+              "imageDirectory": "images/collections/sunlit/planet/60_Planet_Line_Matte_Hoop_Earrings_Detail_Reference_Image_E.jpg",
+              "summaryKo": "도로시만의 입체적인 금속 질감과 팬시컷 랩그로운 다이아몬드를 조합한 제품입니다.\n볼륨감 있는 곡면 위에 서로 다른 형태의 팬시컷을 포인트로 배치해 각도에 따라 다른 빛을 보여줍니다.\n플레인과 텍스처 두 가지 표면으로 전개하며, 펜던트·링귀걸이·반지·뱅글 팔찌로 구성됩니다.",
+              "summaryEn": "This product combines Dorocy's signature three-dimensional metallic texture with fancy-cut lab-grown diamonds.\nBy placing different forms of fancy cuts as accents on a voluminous curved surface, it reveals different lights depending on the angle.\nAvailable in two surface finishes—plain and textured—it consists of a pendant, hoop earrings, ring, and bangle bracelet."
+            },
+            {
+              "no": 61,
+              "displayNo": "61",
+              "sourceName": "플래닛 팬시컷 랩 다이아몬드 반지(2type)",
+              "englishName": "Planet Fancy-Cut Lab-Grown Diamond Ring (2 Types)",
+              "folderName": "61_Planet_Line_Matte_Ring_Detail_Reference_Image_R",
+              "imageDirectory": "images/collections/sunlit/planet/61_Planet_Line_Matte_Ring_Detail_Reference_Image_R.jpg",
+              "summaryKo": "도로시만의 입체적인 금속 질감과 팬시컷 랩그로운 다이아몬드를 조합한 제품입니다.\n볼륨감 있는 곡면 위에 서로 다른 형태의 팬시컷을 포인트로 배치해 각도에 따라 다른 빛을 보여줍니다.\n플레인과 텍스처 두 가지 표면으로 전개하며, 펜던트·링귀걸이·반지·뱅글 팔찌로 구성됩니다.",
+              "summaryEn": "This product combines Dorocy's signature three-dimensional metallic texture with fancy-cut lab-grown diamonds.\nBy placing different forms of fancy cuts as accents on a voluminous curved surface, it reveals different lights depending on the angle.\nAvailable in two surface finishes—plain and textured—it consists of a pendant, hoop earrings, ring, and bangle bracelet."
+            },
+            {
+              "no": 62,
+              "displayNo": "62",
+              "sourceName": "플래닛 팬시컷 랩 다이아몬드 뱅글 팔찌(2type)",
+              "englishName": "Planet Fancy-Cut Lab-Grown Diamond Bangle Bracelet (2 Types)",
+              "folderName": "62_Planet_Line_Matte_Bangle_Bracelet_Detail_Reference_Image_B",
+              "imageDirectory": "images/collections/sunlit/planet/62_Planet_Line_Matte_Bangle_Bracelet_Detail_Reference_Image_B.jpg",
+              "summaryKo": "도로시만의 입체적인 금속 질감과 팬시컷 랩그로운 다이아몬드를 조합한 제품입니다.\n볼륨감 있는 곡면 위에 서로 다른 형태의 팬시컷을 포인트로 배치해 각도에 따라 다른 빛을 보여줍니다.\n플레인과 텍스처 두 가지 표면으로 전개하며, 펜던트·링귀걸이·반지·뱅글 팔찌로 구성됩니다.",
+              "summaryEn": "This product combines Dorocy's signature three-dimensional metallic texture with fancy-cut lab-grown diamonds.\nBy placing different forms of fancy cuts as accents on a voluminous curved surface, it reveals different lights depending on the angle.\nAvailable in two surface finishes—plain and textured—it consists of a pendant, hoop earrings, ring, and bangle bracelet."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
